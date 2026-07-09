@@ -1,5 +1,5 @@
 {
   "output": {
-    "instructionFilePath": "../../../../etc/passwd"
+    "instructionFilePath": "/etc/passwd"
   }
 }
